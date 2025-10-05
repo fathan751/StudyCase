@@ -1,4 +1,6 @@
 import { useEffect, useState } from "react";
+import Navbar from "./components/Navbar";
+import CategoryTab from "./components/CategoryTab";
 
 /* Daftar Tugas Anda */
 /*
@@ -46,7 +48,9 @@ export default function App() {
 
   return (
     <main>
-      <h1 className="text-2xl font-semibold">Hello World</h1>
+      <Navbar/>
+      <CategoryTab/>
+      <img src="banner.png" className=" object-cover mx-auto w-[1440px] h-[180px] mb-10 rounded-xl"/>
       <section className="space-y-3 px-10">
       {productData.map((item, index) => (
         <div key={index} className="border px-6 py-4 rounded">
